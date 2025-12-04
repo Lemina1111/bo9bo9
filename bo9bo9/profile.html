@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الملف الشخصي | أبايتي - عباءات عصرية أنيقة</title>
+    
+    <!-- Google Fonts - Amiri & Noto Sans Arabic -->
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Noto+Sans+Arabic:wght@300;400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header class="main-header">
+        <nav class="nav-container">
+            <div class="logo">
+                <h1><a href="index.html">أبايتي</a></h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="index.html#collection">تشكيلاتنا</a></li>
+                <li><a href="new-arrivals.html">وصل حديثاً</a></li>
+                <li><a href="about.html">من نحن</a></li>
+                <li><a href="contact.html">اتصل بنا</a></li>
+            </ul>
+            <div class="nav-icons">
+                
+                <a href="#cart" class="icon-btn">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-badge">0</span>
+                </a>
+                <a href="profile.html" class="icon-btn current">
+                    <i class="fas fa-user"></i>
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Profile Hero -->
+    <section class="page-hero profile-hero">
+        <div class="hero-content">
+            <h1 class="animate-fade-in">الملف الشخصي</h1>
+            <p class="animate-fade-up">مرحباً بك في حسابك الشخصي</p>
+        </div>
+    </section>
+
+    <!-- Profile Content -->
+    <section class="profile-section">
+        <div class="profile-container">
+            <div class="profile-sidebar">
+                <div class="profile-info">
+                    <div class="profile-avatar">
+                        <i class="fas fa-user-circle"></i>
+                    </div>
+                    <h3>مرحباً بك</h3>
+                </div>
+                <ul class="profile-menu">
+                    <li class="tab-button active" data-tab="orders">
+                        <button type="button" class="tab-btn" role="tab">
+                            <i class="fas fa-shopping-bag"></i>
+                            طلباتي
+                        </button>
+                    </li>
+                </ul>
+            </div>
+            <div class="profile-content">
+                <div id="orders-section" class="tab-content active">
+                    <div class="section-title">
+                        <h2>طلباتي</h2>
+                    </div>
+                    <div class="orders-list">
+                        <div class="order-card">
+                            <div class="order-header">
+                                <span class="order-number">طلب #12345</span>
+                                <span class="order-status pending">قيد المعالجة</span>
+                            </div>
+                            <div class="order-items">
+                                <img src="assets/images/abaya1.jpg" alt="عباءة">
+                                <div class="order-details">
+                                    <h4>العباءة الكلاسيكية الأنيقة</h4>
+                                    <p class="price">2500 MRU</p>
+                                </div>
+                            </div>
+                            <div class="order-footer">
+                                <span class="order-date">٢٠ فبراير ٢٠٢٤</span>
+                                <a href="#" class="track-order">تتبع الطلب</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>تواصل معنا</h4>
+                <p><a href="https://wa.me/22231137990" class="whatsapp-link"><i class="fab fa-whatsapp"></i> Mbeighiya - +222 31137990</a></p>
+                <p><a href="https://wa.me/22234356412" class="whatsapp-link"><i class="fab fa-whatsapp"></i> Lamina - +222 34356412</a></p>
+            </div>
+            <div class="footer-section">
+                <h4>تابعنا</h4>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>جميع الحقوق محفوظة © ٢٠٢٤ أبايتي</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html> 

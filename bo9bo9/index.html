@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أبايتي | Abayti - عباءات عصرية أنيقة</title>
+    
+    <!-- Google Fonts - Amiri & Noto Sans Arabic -->
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Noto+Sans+Arabic:wght@300;400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header class="main-header">
+        <nav class="nav-container">
+            <div class="logo">
+                <h1><a href="index.html">أبايتي</a></h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="current">الرئيسية</a></li>
+                <li><a href="index.html#collection">تشكيلاتنا</a></li>
+                <li><a href="new-arrivals.html">وصل حديثاً</a></li>
+                <li><a href="about.html">من نحن</a></li>
+                <li><a href="contact.html">اتصل بنا</a></li>
+            </ul>
+            <div class="nav-icons">
+                <a href="#search" class="icon-btn">
+                    <i class="fas fa-search"></i>
+                </a>
+                <a href="#cart" class="icon-btn">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-badge">0</span>
+                </a>
+                <a href="profile.html" class="icon-btn">
+                    <i class="fas fa-user"></i>
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Add after header -->
+    <div class="search-overlay" id="searchOverlay">
+        <div class="search-container">
+            <form class="search-form">
+                <input type="text" placeholder="ابحث عن العباءات..." id="searchInput">
+                <button type="button" class="search-close" id="searchClose">
+                    <i class="fas fa-times"></i>
+                </button>
+            </form>
+            <div class="search-results" id="searchResults">
+                <!-- Search results will be populated here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Add after the search overlay -->
+    <div class="cart-overlay" id="cartOverlay">
+        <div class="cart-container">
+            <div class="cart-header">
+                <h3>سلة التسوق</h3>
+                <button class="cart-close" id="cartClose">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="cart-items" id="cartItems">
+                <!-- Cart items will be populated here -->
+            </div>
+            <div class="cart-footer">
+                <div class="cart-total">
+                    <span>المجموع:</span>
+                    <span id="cartTotal">٠ ريال</span>
+                </div>
+                <a href="https://wa.me/22231137990" class="checkout-button">
+                    <i class="fab fa-whatsapp"></i>
+                    اطلب عبر الواتساب
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h2 class="animate-fade-in">أناقة عصرية بلمسة تراثية</h2>
+            <p class="animate-fade-up">اكتشفي تشكيلتنا الجديدة من العباءات العصرية</p>
+            <a href="#collection" class="cta-button">تسوقي الآن</a>
+        </div>
+    </section>
+
+    <!-- Featured Collection -->
+    <section class="featured-collection" id="collection">
+        <h3>تشكيلاتنا المميزة</h3>
+        <div class="collection-filters">
+            <button class="filter-btn active" data-filter="all">الكل</button>
+            <button class="filter-btn" data-filter="classic">كلاسيك</button>
+            <button class="filter-btn" data-filter="modern">عصري</button>
+            <button class="filter-btn" data-filter="premium">فاخر</button>
+        </div>
+        <div class="collection-grid">
+            <!-- Product 1 -->
+            <div class="product-card" data-category="classic">
+                <div class="product-image">
+                    <img src="assets/images/abaya1.jpg" alt="عباءة كلاسيكية أنيقة">
+                    <div class="product-overlay">
+                        <button class="quick-view">عرض سريع</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h4>العباءة الكلاسيكية الأنيقة</h4>
+                    <p class="price">2500 MRU</p>
+                    <a href="https://wa.me/22231137990?text=مرحباً، أود الاستفسار عن العباءة الكلاسيكية الأنيقة" class="add-to-cart">
+                        <span>أضف إلى السلة</span>
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Product 2 -->
+            <div class="product-card" data-category="modern">
+                <div class="product-image">
+                    <img src="assets/images/abaya2.jpg" alt="عباءة عصرية مطرزة">
+                    <div class="product-overlay">
+                        <button class="quick-view">عرض سريع</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h4>العباءة العصرية المطرزة</h4>
+                    <p class="price">3000 MRU</p>
+                    <button class="add-to-cart">
+                        <span>أضف إلى السلة</span>
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Product 3 -->
+            <div class="product-card" data-category="premium">
+                <div class="product-image">
+                    <img src="assets/images/abaya3.jpg" alt="عباءة فاخرة مزخرفة">
+                    <div class="product-overlay">
+                        <button class="quick-view">عرض سريع</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h4>العباءة الفاخرة المزخرفة</h4>
+                    <p class="price">4500 MRU</p>
+                    <button class="add-to-cart">
+                        <span>أضف إلى السلة</span>
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Product 4 -->
+            <div class="product-card" data-category="modern">
+                <div class="product-image">
+                    <img src="assets/images/abaya4.jpg" alt="عباءة عصرية بسيطة">
+                    <div class="product-overlay">
+                        <button class="quick-view">عرض سريع</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h4>العباءة العصرية البسيطة</h4>
+                    <p class="price">2000 MRU</p>
+                    <button class="add-to-cart">
+                        <span>أضف إلى السلة</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Product 5 -->
+            <div class="product-card" data-category="premium">
+                <div class="product-image">
+                    <img src="assets/images/abaya5.jpg" alt="عباءة فاخرة مطرزة بالذهبي">
+                    <div class="product-overlay">
+                        <button class="quick-view">عرض سريع</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h4>العباءة الفاخرة المطرزة بالذهبي</h4>
+                    <p class="price">5000 MRU</p>
+                    <button class="add-to-cart">
+                        <span>أضف إلى السلة</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Product 6 -->
+            <div class="product-card" data-category="classic">
+                <div class="product-image">
+                    <img src="assets/images/abaya6.jpg" alt="عباءة كلاسيكية مزينة">
+                    <div class="product-overlay">
+                        <button class="quick-view">عرض سريع</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h4>العباءة الكلاسيكية المزينة</h4>
+                    <p class="price">2800 MRU</p>
+                    <button class="add-to-cart">
+                        <span>أضف إلى السلة</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Product 7 -->
+            <div class="product-card" data-category="modern">
+                <div class="product-image">
+                    <img src="assets/images/abaya7.jpg" alt="عباءة عصرية ملونة">
+                    <div class="product-overlay">
+                        <button class="quick-view">عرض سريع</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h4>العباءة العصرية الملونة</h4>
+                    <p class="price">3200 MRU</p>
+                    <button class="add-to-cart">
+                        <span>أضف إلى السلة</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Product 8 -->
+            <div class="product-card" data-category="premium">
+                <div class="product-image">
+                    <img src="assets/images/abaya8.jpg" alt="عباءة فاخرة مع تطريز يدوي">
+                    <div class="product-overlay">
+                        <button class="quick-view">عرض سريع</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h4>العباءة الفاخرة مع تطريز يدوي</h4>
+                    <p class="price">5500 MRU</p>
+                    <button class="add-to-cart">
+                        <span>أضف إلى السلة</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Product 9 -->
+            <div class="product-card" data-category="classic">
+                <div class="product-image">
+                    <img src="assets/images/abaya9.jpg" alt="عباءة كلاسيكية أنيقة">
+                    <div class="product-overlay">
+                        <button class="quick-view">عرض سريع</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h4>العباءة الكلاسيكية الأنيقة</h4>
+                    <p class="price">2300 MRU</p>
+                    <button class="add-to-cart">
+                        <span>أضف إلى السلة</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Product 10 -->
+            <div class="product-card" data-category="modern">
+                <div class="product-image">
+                    <img src="assets/images/abaya10.jpg" alt="عباءة عصرية مميزة">
+                    <div class="product-overlay">
+                        <button class="quick-view">عرض سريع</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h4>العباءة العصرية المميزة</h4>
+                    <p class="price">3000 MRU</p>
+                    <button class="add-to-cart">
+                        <span>أضف إلى السلة</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Product 11 -->
+            <div class="product-card" data-category="premium">
+                <div class="product-image">
+                    <img src="assets/images/abaya11.jpg" alt="عباءة فاخرة مع لمسات ذهبية">
+                    <div class="product-overlay">
+                        <button class="quick-view">عرض سريع</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h4>العباءة الفاخرة مع لمسات ذهبية</h4>
+                    <p class="price">4800 MRU</p>
+                    <button class="add-to-cart">
+                        <span>أضف إلى السلة</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Product 12 -->
+            <div class="product-card" data-category="classic">
+                <div class="product-image">
+                    <img src="assets/images/abaya12.jpg" alt="عباءة كلاسيكية فخمة">
+                    <div class="product-overlay">
+                        <button class="quick-view">عرض سريع</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h4>العباءة الكلاسيكية الفخمة</h4>
+                    <p class="price">3500 MRU</p>
+                    <button class="add-to-cart">
+                        <span>أضف إلى السلة</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="feature">
+            <i class="fas fa-shipping-fast"></i>
+            <h4>توصيل سريع</h4>
+            <p>خلال ٢-٣ أيام عمل</p>
+        </div>
+        <div class="feature">
+            <i class="fas fa-medal"></i>
+            <h4>جودة عالية</h4>
+            <p>أقمشة فاخرة مختارة بعناية</p>
+        </div>
+        <div class="feature">
+            <i class="fas fa-undo"></i>
+            <h4>إرجاع مجاني</h4>
+            <p>خلال ١٤ يوم</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>تواصل معنا</h4>
+                <p><a href="https://wa.me/22231137990" class="whatsapp-link"><i class="fab fa-whatsapp"></i> Mbeighiya - +222 31137990</a></p>
+                <p><a href="https://wa.me/22234356412" class="whatsapp-link"><i class="fab fa-whatsapp"></i> Lamina - +222 34356412</a></p>
+                <p><i class="fas fa-envelope"></i> info@abayti.com</p>
+            </div>
+            <div class="footer-section">
+                <h4>تابعنا</h4>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>جميع الحقوق محفوظة © ٢٠٢٤ أبايتي</p>
+        </div>
+    </footer>
+
+    <!-- Add this right before the closing body tag -->
+    <div class="quick-view-modal" id="quickViewModal">
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="modal-body">
+                <div class="product-preview">
+                    <img src="" alt="" id="modalImage">
+                </div>
+                <div class="product-details">
+                    <h3 id="modalTitle"></h3>
+                    <p class="modal-price" id="modalPrice"></p>
+                    <div class="product-description">
+                        <h4>وصف المنتج</h4>
+                        <p id="modalDescription"></p>
+                    </div>
+                    <div class="product-features">
+                        <h4>المميزات</h4>
+                        <ul>
+                            <li>قماش فاخر عالي الجودة</li>
+                            <li>تطريز يدوي متقن</li>
+                            <li>تصميم عصري أنيق</li>
+                        </ul>
+                    </div>
+                    <a href="" class="whatsapp-inquiry" id="modalWhatsapp">
+                        <i class="fab fa-whatsapp"></i>
+                        استفسر عبر الواتساب
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html> 
